@@ -1,0 +1,9 @@
+# Données brutes : ~150 Mo, retéléchargées par `python src/download_data.py`
+data/raw/
+
+# Divers
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.venv/
