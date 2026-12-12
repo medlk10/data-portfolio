@@ -10,15 +10,27 @@ faut-il craindre une fuite ?
 L'analyse porte sur **douze mois de transactions réelles**, du 10 décembre 2010 au
 9 décembre 2011 : 500 927 lignes de vente, 9,84 M£, 18 943 commandes et 4 261 clients identifiés.
 
+**Deux bases, nommées partout.** Le document n'utilise que deux dénominateurs, et chaque
+pourcentage dit duquel il s'agit :
+
+- **part du CA total** : 9 839 595 £, toutes les lignes de vente, y compris celles qui n'ont
+  pas d'identifiant client ;
+- **part du CA des clients identifiés** : 8 428 926 £, soit 85,7 % du CA total, réalisés par
+  4 261 clients sur 377 025 lignes. Les 1 410 670 £ restants (14,3 % du CA total) sont des
+  ventes sans compte client : elles sont exclues des analyses par client et mesurées à part.
+
+Le taux d'annulation, lui, se rapporte au **CA brut** de 10 672 211 £ : les ventes
+(9 839 595 £) plus les annulations (832 616 £).
+
 ## En bref
 
-- **43 clients sur 4 261 font 32 % du chiffre d'affaires.** Les 213 plus gros (5 %) en font la
+- **43 clients sur 4 261 font 32 % du CA des clients identifiés.** Les 213 plus gros (5 %) en font la
   moitié. Le client médian dépense 657 £ dans l'année.
 - **Le risque n'est pas la fuite des petits clients.** Les clients perdus représentent 18 % du
-  portefeuille mais seulement 6 % du chiffre d'affaires. La fragilité vient de la dépendance à
+  portefeuille mais seulement 6 % du CA des clients identifiés. La fragilité vient de la dépendance à
   quelques comptes, pas du renouvellement.
-- **Le catalogue, lui, est dispersé.** Il faut 100 références pour atteindre 33 % du chiffre
-  d'affaires et aucun produit ne dépasse 2 % des ventes. La disparition d'une référence se
+- **Le catalogue, lui, est dispersé.** Il faut 100 références pour atteindre 32,8 % du CA total
+  et aucun produit ne dépasse 2 % du CA total. La disparition d'une référence se
   remplace, celle d'un gros compte non.
 
 ## Les données
@@ -53,7 +65,7 @@ change les résultats. Tous sont comptés et justifiés dans le notebook.
 | Codes non-produits (frais de port, remises, ajustements) | 2 256 | Exclus du chiffre d'affaires marchandises |
 | Quantités négatives hors annulation | 1 272 | Supprimées : ajustements de stock, avaries |
 | Prix unitaire nul ou négatif | 1 063 | Supprimés : échantillons, erreurs de saisie |
-| Client non identifié | 123 902 lignes | Exclues des analyses par client, 14 % du CA quantifié à part |
+| Client non identifié | 123 902 lignes | Exclues des analyses par client, 14,3 % du CA total quantifié à part |
 | Doublons exacts | 12 133 | Supprimés |
 
 Deux décisions méritent d'être soulignées.
@@ -62,8 +74,7 @@ Les **codes non-produits** (POST, DOT, M, AMAZONFEE) sont de vraies recettes, ma
 pas des marchandises. Les garder fait passer les frais de port en tête du classement des
 produits, ce qui n'a aucun sens économique.
 
-Les lignes **sans identifiant client** représentent un quart des lignes et 14 % du chiffre
-d'affaires. Les supprimer reviendrait à effacer une part réelle de l'activité. Elles sont donc
+Les lignes **sans identifiant client** représentent un quart des lignes et 14,3 % du CA total. Les supprimer reviendrait à effacer une part réelle de l'activité. Elles sont donc
 retirées des analyses par client, et leur poids est mesuré séparément.
 
 Au total, 2,6 % des lignes sont écartées. La base de travail contient 500 927 lignes de vente.
@@ -85,8 +96,8 @@ commerciale.
 
 ![Chiffre d'affaires mensuel](figures/01_ca_mensuel.png)
 
-Septembre, octobre et novembre portent 36 % du chiffre d'affaires de l'année, avec un pic en
-novembre à 1,45 M£, soit 14,8 % de l'année à lui seul. C'est un distributeur de cadeaux : la
+Septembre, octobre et novembre portent 36 % du CA total de l'année, avec un pic en
+novembre à 1,45 M£, soit 14,8 % du CA total à lui seul. C'est un distributeur de cadeaux : la
 période de Noël concentre les commandes de réassort. Une rupture de stock en octobre coûte donc
 beaucoup plus cher qu'en février.
 
@@ -98,14 +109,16 @@ confirme une clientèle de revendeurs plutôt que de particuliers.
 
 ![Concentration du chiffre d'affaires par client](figures/02_concentration_clients.png)
 
-| Tranche de clients | Nombre | Part du CA |
+| Tranche de clients | Nombre | Part du CA des clients identifiés |
 |---|---|---|
 | 1 % les plus gros | 43 | 32,1 % |
 | 5 % | 213 | 50,3 % |
 | 10 % | 426 | 61,2 % |
 | 20 % | 852 | 74,4 % |
 
-La courbe s'écarte fortement de la diagonale. La perte d'un seul très gros compte se verrait
+La courbe s'écarte fortement de la diagonale. Les parts ci-dessus rapportent le CA de ces
+43 à 852 clients au CA des 4 261 clients identifiés (8 428 926 £) ; ramenées au CA total
+de 9 839 595 £, les mêmes tranches valent 27,5 %, 43,1 %, 52,4 % et 63,8 %. La perte d'un seul très gros compte se verrait
 immédiatement dans les résultats, alors qu'il faudrait des centaines de petits clients pour
 compenser.
 
@@ -113,7 +126,7 @@ compenser.
 
 ![Segments de clients](figures/03_segments_rfm.png)
 
-| Segment | Clients | Part des clients | CA | Part du CA | CA moyen |
+| Segment | Clients | Part des 4 261 clients identifiés | CA | Part du CA des clients identifiés | CA moyen |
 |---|---|---|---|---|---|
 | Champions | 955 | 22,4 % | 5 319 889 £ | 63,1 % | 5 571 £ |
 | Nouveaux à développer | 1 563 | 36,7 % | 1 203 961 £ | 14,3 % | 770 £ |
@@ -122,14 +135,14 @@ compenser.
 | Hibernants | 490 | 11,5 % | 279 745 £ | 3,3 % | 571 £ |
 | À risque | 123 | 2,9 % | 204 077 £ | 2,4 % | 1 659 £ |
 
-Les **champions** sont 22 % des clients et 63 % du chiffre d'affaires, avec 5 571 £ par client
-en moyenne. C'est la population à suivre individuellement.
+Les **champions** sont 22 % des clients identifiés et 63 % de leur chiffre d'affaires, avec
+5 571 £ par client en moyenne. C'est la population à suivre individuellement.
 
 Les clients **à risque** sont peu nombreux (123, soit 3 % du portefeuille) et ne pèsent que
-2,4 % du chiffre d'affaires, mais leur panier moyen de 1 659 £ vaut deux fois et demie celui
+2,4 % du CA des clients identifiés, mais leur panier moyen de 1 659 £ vaut deux fois et demie celui
 du client médian (657 £) : ce sont d'anciens bons clients qui se sont arrêtés. Les rappeler coûte peu.
 
-Les clients **perdus** sont 18 % du portefeuille pour 6 % du chiffre d'affaires. C'est
+Les clients **perdus** sont 18 % des clients identifiés pour 6 % de leur CA. C'est
 contre-intuitif et c'est une bonne nouvelle : le portefeuille ne saigne pas par les petits
 clients. Relancer cette population coûterait cher pour peu de retour.
 
@@ -137,23 +150,22 @@ clients. Relancer cette population coûterait cher pour peu de retour.
 
 ![Meilleures références](figures/04_top_produits.png)
 
-3 866 références sont vendues dans l'année. Les dix meilleures font 9,5 % du chiffre
-d'affaires, les cent meilleures 33 %. Aucun produit ne dépasse 2 % des ventes. Le contraste
-avec les clients est net : 5 % des clients suffisent à faire la moitié du chiffre d'affaires,
-alors qu'il faut 100 références pour en faire un tiers.
+3 866 références sont vendues dans l'année. Les dix meilleures font 9,5 % du CA total, les cent meilleures 32,8 %. Aucun produit ne
+dépasse 2 % du CA total. Le contraste avec les clients est net : 5 % des clients identifiés
+suffisent à faire la moitié de leur CA, alors qu'il faut 100 références pour faire un tiers du
+CA total.
 
 Une remarque sur le classement : la première référence, « Paper Craft, Little Birdie », vient
-d'une **seule commande de 80 995 unités** passée le 9 décembre 2011, qui pèse 1,7 % du chiffre
-d'affaires à elle seule. Elle est conservée, c'est une vraie vente, mais un classement qui la
+d'une **seule commande de 80 995 unités** passée le 9 décembre 2011, qui pèse 1,7 % du CA total à elle seule. Elle est conservée, c'est une vraie vente, mais un classement qui la
 présenterait comme un best-seller régulier serait faux.
 
 ### Le premier achat ne dit presque rien de la valeur d'un client
 
 ![Fréquence de commande](figures/05_repetition_commandes.png)
 
-Un client sur trois n'a commandé qu'une fois dans l'année, et ces clients ne font que 7,5 % du
-chiffre d'affaires. À l'opposé, les 86 clients qui commandent plus de vingt fois représentent
-2 % du portefeuille et 30 % du chiffre d'affaires. Tout se joue sur la transformation du
+Un client sur trois n'a commandé qu'une fois dans l'année, et ces clients ne font que 7,5 % du CA des
+clients identifiés. À l'opposé, les 86 clients qui commandent plus de vingt fois représentent
+2 % des clients identifiés et 30 % de leur CA. Tout se joue sur la transformation du
 premier achat en commande régulière.
 
 ## Réponse à la question
@@ -164,13 +176,13 @@ comptes existants, en particulier les 123 clients installés qui ont arrêté de
 
 | Constat | Chiffre | Ce que ça implique |
 |---|---|---|
-| Concentration clients | 43 clients (1 %) font 32 % du CA, 213 (5 %) en font 50 % | Un compte perdu se voit tout de suite dans les résultats |
-| Poids des champions | 22 % des clients, 63 % du CA, 5 571 £ par client | Population à suivre individuellement |
-| Clients à risque | 123 clients, 2,4 % du CA, panier moyen 1 659 £ | Petits en volume, gros en valeur unitaire : à rappeler |
-| Clients perdus | 18 % du portefeuille, 6 % du CA | Le portefeuille ne saigne pas par les petits clients |
-| Concentration produits | 100 références pour 33 % du CA, aucun produit au-dessus de 2 % | Risque produit faible, le catalogue est un atout |
-| Saisonnalité | 36 % du CA de septembre à novembre, 43 % avec décembre | Le stock se joue au troisième trimestre |
-| Annulations | 832 616 £, soit 7,8 % du CA brut | Un point de marge à travailler |
+| Concentration clients | 43 clients (1 %) font 32 % du CA des clients identifiés, 213 (5 %) en font 50 % | Un compte perdu se voit tout de suite dans les résultats |
+| Poids des champions | 22 % des clients identifiés, 63 % de leur CA, 5 571 £ par client | Population à suivre individuellement |
+| Clients à risque | 123 clients, 2,4 % du CA des clients identifiés, panier moyen 1 659 £ | Petits en volume, gros en valeur unitaire : à rappeler |
+| Clients perdus | 18 % des clients identifiés, 6 % de leur CA | Le portefeuille ne saigne pas par les petits clients |
+| Concentration produits | 100 références pour 32,8 % du CA total, aucun produit au-dessus de 2 % | Risque produit faible, le catalogue est un atout |
+| Saisonnalité | 36 % du CA total de septembre à novembre, 43 % avec décembre | Le stock se joue au troisième trimestre |
+| Annulations | 832 616 £, soit 7,8 % d'un CA brut de 10 672 211 £ | Un point de marge à travailler |
 
 ## Limites
 
@@ -179,7 +191,7 @@ marchandises. Un client qui achète beaucoup à prix cassé peut rapporter moins
 moyen au prix plein. Toutes les conclusions portent sur le chiffre d'affaires, jamais sur la
 rentabilité. C'est la limite la plus importante de cette analyse.
 
-**14 % du chiffre d'affaires sans identifiant client.** Ces ventes sont exclues des analyses
+**14,3 % du CA total sans identifiant client.** Ces ventes sont exclues des analyses
 par client. Si elles correspondent à quelques gros comptes non enregistrés, la concentration
 réelle est encore plus forte que ce qui est mesuré.
 
@@ -197,7 +209,7 @@ courbe entière.
 
 **Ce que ferait une analyse plus complète.** Les coûts d'abord, pour passer du chiffre
 d'affaires à la marge, ce qui changerait la priorisation des comptes. Les motifs d'annulation
-ensuite, pour comprendre les 7,8 % de chiffre d'affaires annulé. Et trois ans d'historique pour
+ensuite, pour comprendre les 7,8 % de CA brut annulé. Et trois ans d'historique pour
 distinguer une vraie saisonnalité d'une année particulière, puis un modèle de probabilité de
 réachat par client pour cibler les relances au lieu de les décider à la main.
 
