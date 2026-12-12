@@ -38,6 +38,10 @@ function formaterP(p) {
   return nombre(p, 3);
 }
 
+function valeurTendance(ligne) {
+  return ligne.moyenne !== undefined && ligne.moyenne !== null ? ligne.moyenne : ligne.anomalie;
+}
+
 /* ---------- Statistiques ---------- */
 
 function penteSen(points) {
@@ -137,7 +141,7 @@ function nomSelection() {
 
 function mettreAJourIndicateurs() {
   const fenetre = serieFenetre();
-  const pointsAnomalie = fenetre.filter((l) => l.anomalie !== null).map((l) => [l.annee, l.anomalie]);
+  const pointsAnomalie = fenetre.filter((l) => valeurTendance(l) !== null).map((l) => [l.annee, valeurTendance(l)]);
   const stats = tendance(pointsAnomalie);
 
   document.getElementById("kpi-tendance").textContent = stats.pente === null
@@ -166,8 +170,8 @@ function mettreAJourIndicateurs() {
 
   const significatives = etat.donnees.stations.filter((s) => {
     const points = s.serie
-      .filter((l) => l.annee >= etat.debut && l.annee <= etat.fin && l.anomalie !== null)
-      .map((l) => [l.annee, l.anomalie]);
+      .filter((l) => l.annee >= etat.debut && l.annee <= etat.fin && valeurTendance(l) !== null)
+      .map((l) => [l.annee, valeurTendance(l)]);
     const st = tendance(points);
     return st.p !== null && st.p < 0.05;
   }).length;
@@ -210,7 +214,7 @@ function graphiquePrincipal() {
   const fenetre = serieFenetre();
   const etiquettes = fenetre.map((l) => l.annee);
   const valeurs = fenetre.map((l) => l.anomalie);
-  const points = fenetre.filter((l) => l.anomalie !== null).map((l) => [l.annee, l.anomalie]);
+  const points = fenetre.filter((l) => valeurTendance(l) !== null).map((l) => [l.annee, valeurTendance(l)]);
   const stats = tendance(points);
 
   let droite = etiquettes.map(() => null);
@@ -413,8 +417,8 @@ function couleurTendance(valeur, min, max) {
 function tendancesFenetre() {
   const valeurs = etat.donnees.stations.map((s) => {
     const points = s.serie
-      .filter((l) => l.annee >= etat.debut && l.annee <= etat.fin && l.anomalie !== null)
-      .map((l) => [l.annee, l.anomalie]);
+      .filter((l) => l.annee >= etat.debut && l.annee <= etat.fin && valeurTendance(l) !== null)
+      .map((l) => [l.annee, valeurTendance(l)]);
     return { id: s.id, stats: tendance(points) };
   });
   const pentes = valeurs.map((v) => v.stats.pente).filter((v) => v !== null);
