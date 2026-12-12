@@ -1,0 +1,9 @@
+ville;station;altitude_m;annees_valides;tendance_c_par_decennie;ci_bas;ci_haut;p_value;seuil_p95_c;jours_chauds_1982_1994_pct;jours_chauds_2015_2024_pct;tendance_jours_chauds_pts_par_decennie;p_value_jours_chauds
+Midelt;Midelt;1508;36;0.772;0.583;0.933;0.0;34.9;2.91;10.8;2.494;0.0
+Casablanca;Casablanca - Anfa;62;41;0.608;0.474;0.77;0.0;27.7;4.41;8.77;1.182;0.00061
+Oujda;Oujda - Angad;468;42;0.555;0.407;0.677;0.0;36.6;4.95;8.92;1.465;2e-05
+Marrakech;Marrakech - Menara;468;43;0.475;0.333;0.604;0.0;40.3;5.59;7.72;0.82;0.033
+Ouarzazate;Ouarzazate;1139;43;0.474;0.372;0.592;0.0;39.0;2.06;12.03;3.1;0.0
+Tanger;Tanger - ville;86;43;0.35;0.244;0.473;0.0;32.9;4.96;6.69;0.708;0.04083
+Tetouan;Tetouan - Saniat Rmel;3;41;0.275;0.15;0.405;1e-05;31.7;4.43;7.24;1.029;0.00021
+Rabat;Rabat - Sale;84;41;0.119;-0.01;0.208;0.06376;29.8;4.86;7.55;1.106;0.04422

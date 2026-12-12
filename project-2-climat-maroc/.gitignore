@@ -1,0 +1,8 @@
+# Données brutes : ~7 Mo de fichiers .dly, retéléchargées par `python src/telecharger_donnees.py`
+data/raw/
+
+# Divers
+__pycache__/
+*.pyc
+.DS_Store
+.venv/

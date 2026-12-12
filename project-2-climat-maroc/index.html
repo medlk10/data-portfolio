@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Climat du Maroc — tableau de bord interactif (1982-2024)</title>
+<meta name="description" content="Tableau de bord interactif : réchauffement et jours de chaleur extrême dans huit stations météorologiques marocaines, données GHCN-Daily (NOAA).">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="entete">
+  <div class="conteneur">
+    <p class="sur-titre">Projet 2 · Données climatiques · Maroc</p>
+    <h1>Le climat du Maroc se réchauffe-t-il partout au même rythme&nbsp;?</h1>
+    <p class="chapeau">
+      Huit stations météorologiques, quarante-trois années de mesures quotidiennes (1982-2024).
+      Le tableau de bord recalcule les tendances à la volée : choisissez une station et une période,
+      les chiffres se mettent à jour.
+    </p>
+    <p class="source">Source : <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/" target="_blank" rel="noopener">GHCN-Daily, NOAA/NCEI</a> — données publiques, station par station.</p>
+  </div>
+</header>
+
+<main class="conteneur">
+
+  <section class="indicateurs" aria-label="Indicateurs clés">
+    <article class="carte-indicateur">
+      <p class="etiquette">Réchauffement sur la période</p>
+      <p class="valeur" id="kpi-tendance">—</p>
+      <p class="precision" id="kpi-tendance-detail">—</p>
+    </article>
+    <article class="carte-indicateur">
+      <p class="etiquette">Année la plus chaude</p>
+      <p class="valeur" id="kpi-annee">—</p>
+      <p class="precision" id="kpi-annee-detail">—</p>
+    </article>
+    <article class="carte-indicateur">
+      <p class="etiquette">Jours de chaleur extrême</p>
+      <p class="valeur" id="kpi-chauds">—</p>
+      <p class="precision" id="kpi-chauds-detail">—</p>
+    </article>
+    <article class="carte-indicateur">
+      <p class="etiquette">Stations significatives</p>
+      <p class="valeur" id="kpi-significatif">—</p>
+      <p class="precision" id="kpi-significatif-detail">—</p>
+    </article>
+  </section>
+
+  <section class="bloc deux-colonnes">
+    <div class="panneau">
+      <div class="panneau-entete">
+        <h2>Où se réchauffe-t-on le plus&nbsp;?</h2>
+        <p class="note">Couleur = tendance sur la période choisie. Cliquez une station pour l'examiner.</p>
+      </div>
+      <div id="carte" role="img" aria-label="Carte des huit stations météorologiques marocaines"></div>
+      <div class="legende-carte" id="legende-carte"></div>
+    </div>
+
+    <div class="panneau">
+      <div class="panneau-entete">
+        <h2>Choisir une station et une période</h2>
+      </div>
+      <label class="etiquette-champ" for="selecteur-station">Station</label>
+      <select id="selecteur-station"></select>
+
+      <div class="fenetre">
+        <div class="ligne-fenetre">
+          <label for="debut">Début : <strong id="valeur-debut">1982</strong></label>
+          <input type="range" id="debut" min="1982" max="2024" step="1" value="1982">
+        </div>
+        <div class="ligne-fenetre">
+          <label for="fin">Fin : <strong id="valeur-fin">2024</strong></label>
+          <input type="range" id="fin" min="1982" max="2024" step="1" value="2024">
+        </div>
+        <p class="note" id="note-fenetre">43 années sélectionnées.</p>
+      </div>
+
+      <div class="fiche" id="fiche-station"></div>
+      <button type="button" class="bouton-secondaire" id="reinitialiser">Revenir à la période complète</button>
+    </div>
+  </section>
+
+  <section class="panneau">
+    <div class="panneau-entete">
+      <h2 id="titre-principal">Écart annuel de température</h2>
+      <p class="note" id="sous-titre-principal">Écart à la moyenne 1982-2011, en °C. La droite est la tendance de Sen sur la période choisie.</p>
+    </div>
+    <div class="zone-graphique"><canvas id="graphique-principal"></canvas></div>
+  </section>
+
+  <section class="bloc deux-colonnes">
+    <div class="panneau">
+      <div class="panneau-entete">
+        <h2>Jours de chaleur extrême</h2>
+        <p class="note">Part des jours au-dessus du 95<sup>e</sup> percentile de 1982-2011, propre à chaque station.</p>
+      </div>
+      <div class="zone-graphique petit"><canvas id="graphique-chauds"></canvas></div>
+    </div>
+    <div class="panneau">
+      <div class="panneau-entete">
+        <h2>Réchauffement par saison</h2>
+        <p class="note">Tendance de Sen par saison sur la période choisie, en °C par décennie.</p>
+      </div>
+      <div class="zone-graphique petit"><canvas id="graphique-saisons"></canvas></div>
+    </div>
+  </section>
+
+  <section class="panneau">
+    <div class="panneau-entete">
+      <h2>Toutes les stations</h2>
+      <p class="note">Tendances recalculées sur la période choisie. Cliquez une ligne pour ouvrir la station.</p>
+    </div>
+    <div class="table-defilante">
+      <table id="tableau-stations">
+        <thead>
+          <tr>
+            <th scope="col">Station</th>
+            <th scope="col">Altitude</th>
+            <th scope="col">Tendance (°C/décennie)</th>
+            <th scope="col">Intervalle à 95 %</th>
+            <th scope="col">p-value</th>
+            <th scope="col">Jours extrêmes (fin de période)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panneau methode">
+    <div class="panneau-entete">
+      <h2>Méthode et limites</h2>
+    </div>
+    <div class="colonnes-texte">
+      <div>
+        <h3>Ce qui est calculé</h3>
+        <ul>
+          <li><strong>Tendance</strong> : pente de Sen (médiane des pentes deux à deux), avec intervalle de confiance à 95 % et test de Mann-Kendall. Aucune hypothèse de normalité, robuste aux valeurs aberrantes.</li>
+          <li><strong>Anomalie</strong> : écart à la moyenne 1982-2011 de la même station, pour ne pas comparer Marrakech (20 °C de moyenne) et Midelt (15 °C).</li>
+          <li><strong>Chaleur extrême</strong> : chaque station a son propre seuil, le 95<sup>e</sup> percentile de ses maxima quotidiens entre 1982 et 2011. Un jour « extrême » à Tanger (33 °C) n'a rien à voir avec un jour extrême à Marrakech (40 °C).</li>
+          <li><strong>Vue « Tout le Maroc »</strong> : moyenne simple des huit stations, sans pondération géographique.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Ce que ces chiffres ne disent pas</h3>
+        <ul>
+          <li>Huit stations ne représentent pas tout le territoire : le sud saharien et l'est désertique sont absents.</li>
+          <li>Les séries de stations ne sont pas homogènes : déménagements, changements d'instruments et effet urbain peuvent créer une partie de la tendance. L'écart entre Rabat-Salé (+0,12 °C/décennie) et Casablanca-Anfa (+0,61) sur 60 km est plus probablement un artefact de mesure qu'un climat différent.</li>
+          <li>Le calcul porte sur des jours disponibles : une année est retenue avec au moins 330 jours valides pour la moyenne et 250 pour les extrêmes. Les parts de jours extrêmes sont donc des proportions, pas des décomptes bruts.</li>
+          <li>Aucune attribution : ce travail mesure une évolution, il n'en attribue pas la cause.</li>
+          <li>Les précipitations sont hors périmètre : trop de lacunes dans les relevés quotidiens pour une tendance défendable.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note telechargement">Séries annuelles de cette page : <a href="donnees.json" download>donnees.json</a> · Code de l'analyse : <a href="src/analyser.py">src/analyser.py</a> · Données quotidiennes préparées : <a href="data/clean/quotidien.csv.gz">data/clean/quotidien.csv.gz</a></p>
+  </section>
+</main>
+
+<footer class="pied">
+  <div class="conteneur">
+    <p>Projet 2 — tableau de bord construit avec Python (pandas, scipy) et publié sur GitHub Pages. Données : GHCN-Daily, NOAA/NCEI, domaine public.</p>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
