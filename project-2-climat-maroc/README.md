@@ -62,7 +62,7 @@ dans l'inventaire GHCN ; huit ont été retenues (règle ci-dessous).
 |---|---|---|---|---|---|---|
 | Tanger | Tanger - ville | `MOE00147752` | 35,78 / 5,82 | 86 m | Littoral nord | 43 |
 | Tetouan | Tetouan - Saniat Rmel | `MOM00060318` | 35,59 / 5,32 | 3 m | Littoral nord | 41 |
-| Oujda | Oujda - Angad | `MOE00147755` | 34,78 / 1,93 | 468 m | Interieur nord-est | 42 |
+| Oujda | Oujda - Angad | `MOE00147755` | 34,78 / 1,93 | 468 m | Intérieur nord-est | 42 |
 | Rabat | Rabat - Sale | `MOM00060135` | 34,05 / 6,75 | 84 m | Littoral atlantique | 41 |
 | Casablanca | Casablanca - Anfa | `MOM00060155` | 33,56 / 7,66 | 62 m | Littoral atlantique | 41 |
 | Midelt | Midelt | `MO000060195` | 32,68 / 4,73 | 1508 m | Moyen Atlas | 36 |
@@ -137,14 +137,14 @@ au-dessus de +0,8 °C.
 
 | Station | Site | Altitude | Tendance (°C/décennie) | IC 95 % | p-value | Seuil extrême | Jours extrêmes 1982-1994 → 2015-2024 |
 |---|---|---|---|---|---|---|---|
-| Midelt | Midelt | 1508 | 0,77 | [+0,58 ; +0,93] | 0.0 | 34,9 °C | 3 % → 11 % |
-| Casablanca | Casablanca - Anfa | 62 | 0,61 | [+0,47 ; +0,77] | 0.0 | 27,7 °C | 4 % → 9 % |
-| Oujda | Oujda - Angad | 468 | 0,56 | [+0,41 ; +0,68] | 0.0 | 36,6 °C | 5 % → 9 % |
-| Marrakech | Marrakech - Menara | 468 | 0,48 | [+0,33 ; +0,60] | 0.0 | 40,3 °C | 6 % → 8 % |
-| Ouarzazate | Ouarzazate | 1139 | 0,47 | [+0,37 ; +0,59] | 0.0 | 39,0 °C | 2 % → 12 % |
-| Tanger | Tanger - ville | 86 | 0,35 | [+0,24 ; +0,47] | 0.0 | 32,9 °C | 5 % → 7 % |
-| Tetouan | Tetouan - Saniat Rmel | 3 | 0,27 | [+0,15 ; +0,40] | 1e-05 | 31,7 °C | 4 % → 7 % |
-| Rabat | Rabat - Sale | 84 | 0,12 | [−0,01 ; +0,21] | 0.06376 | 29,8 °C | 5 % → 8 % |
+| Midelt | Midelt | 1508 | 0,77 | [+0,58 ; +0,93] | < 0,0001 | 34,9 °C | 3 % → 11 % |
+| Casablanca | Casablanca - Anfa | 62 | 0,61 | [+0,47 ; +0,77] | < 0,0001 | 27,7 °C | 4 % → 9 % |
+| Oujda | Oujda - Angad | 468 | 0,56 | [+0,41 ; +0,68] | < 0,0001 | 36,6 °C | 5 % → 9 % |
+| Marrakech | Marrakech - Menara | 468 | 0,48 | [+0,33 ; +0,60] | < 0,0001 | 40,3 °C | 6 % → 8 % |
+| Ouarzazate | Ouarzazate | 1139 | 0,47 | [+0,37 ; +0,59] | < 0,0001 | 39,0 °C | 2 % → 12 % |
+| Tanger | Tanger - ville | 86 | 0,35 | [+0,24 ; +0,47] | < 0,0001 | 32,9 °C | 5 % → 7 % |
+| Tetouan | Tetouan - Saniat Rmel | 3 | 0,27 | [+0,15 ; +0,40] | < 0,0001 | 31,7 °C | 4 % → 7 % |
+| Rabat | Rabat - Sale | 84 | 0,12 | [−0,01 ; +0,21] | 0,064 | 29,8 °C | 5 % → 8 % |
 
 Midelt (+0,77 °C/décennie, 1 508 m) et Casablanca-Anfa (+0,61) arrivent en tête ; Rabat-Salé (+0,12,
 non significatif) ferme la marche. Entre les deux, un fait méthodologique : deux stations distantes de

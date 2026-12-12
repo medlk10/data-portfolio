@@ -24,7 +24,7 @@ BASE_URL = "https://www.ncei.noaa.gov/pub/data/ghcn/daily"
 STATIONS = [
     ("MOE00147752", "Tanger", "Tanger - ville", 35.780, -5.820, 86, "Littoral nord"),
     ("MOM00060318", "Tetouan", "Tetouan - Saniat Rmel", 35.594, -5.320, 3, "Littoral nord"),
-    ("MOE00147755", "Oujda", "Oujda - Angad", 34.780, -1.930, 468, "Interieur nord-est"),
+    ("MOE00147755", "Oujda", "Oujda - Angad", 34.780, -1.930, 468, "Intérieur nord-est"),
     ("MOM00060135", "Rabat", "Rabat - Sale", 34.051, -6.752, 84, "Littoral atlantique"),
     ("MOM00060155", "Casablanca", "Casablanca - Anfa", 33.557, -7.660, 62, "Littoral atlantique"),
     ("MOM00060230", "Marrakech", "Marrakech - Menara", 31.607, -8.036, 468, "Interieur"),

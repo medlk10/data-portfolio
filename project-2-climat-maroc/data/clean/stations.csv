@@ -1,7 +1,7 @@
 id_ghcn,ville,station,latitude,longitude,altitude_m,zone
 MOE00147752,Tanger,Tanger - ville,35.78,-5.82,86,Littoral nord
 MOM00060318,Tetouan,Tetouan - Saniat Rmel,35.594,-5.32,3,Littoral nord
-MOE00147755,Oujda,Oujda - Angad,34.78,-1.93,468,Interieur nord-est
+MOE00147755,Oujda,Oujda - Angad,34.78,-1.93,468,Intérieur nord-est
 MOM00060135,Rabat,Rabat - Sale,34.051,-6.752,84,Littoral atlantique
 MOM00060155,Casablanca,Casablanca - Anfa,33.557,-7.66,62,Littoral atlantique
 MOM00060230,Marrakech,Marrakech - Menara,31.607,-8.036,468,Interieur
