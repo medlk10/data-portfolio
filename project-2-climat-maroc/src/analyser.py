@@ -71,9 +71,9 @@ def tendance(annees, valeurs):
     pente, _, ci_bas, ci_haut = stats.theilslopes(valeurs, annees, 0.95)
     _, p_value = stats.kendalltau(annees, valeurs)
     return {
-        "pente": round(pente * 10, 3),
-        "ci_bas": round(ci_bas * 10, 3),
-        "ci_haut": round(ci_haut * 10, 3),
+        "pente": round(pente * 10, 2),
+        "ci_bas": round(ci_bas * 10, 2),
+        "ci_haut": round(ci_haut * 10, 2),
         "p": float(p_value),
         "n": int(len(annees)),
     }

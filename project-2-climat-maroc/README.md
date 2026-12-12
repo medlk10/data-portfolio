@@ -7,13 +7,13 @@ Ce projet analyse les relevés quotidiens de huit stations marocaines entre 1982
 moyenne, maxima quotidiens, et jours de chaleur extrême. Il produit un tableau de bord interactif qui
 recalcule les tendances dans le navigateur pour la période et la station choisies.
 
-Le résultat tient en deux phrases. Le pays se réchauffe de **+0,46 °C par décennie** en moyenne,
+Le résultat tient en deux phrases. Le pays se réchauffe de **+0,45 °C par décennie** en moyenne,
 mais l'écart entre stations va de +0,12 °C par décennie à
 +0,77 °C par décennie. Et les jours de chaleur extrême augmentent plus vite que la moyenne.
 
 ## En bref
 
-- **+0,46 °C par décennie** sur la moyenne des huit stations entre 1982 et 2024
+- **+0,45 °C par décennie** sur la moyenne des huit stations entre 1982 et 2024
   (intervalle de confiance à 95 % : +0,35 à +0,56 ; p < 0,0001).
 - **Les trois années les plus chaudes sont les trois dernières** : 2024 (+1,75 °C d'écart à la référence),
   2023 (+1,65), 2022 (+1,60). La décennie 2015-2024 est
@@ -128,8 +128,8 @@ ensuite est un signal.
 
 Sur les huit stations moyennées, l'écart à la référence 1982-2011 passe d'environ −0,3 °C sur la
 première décennie à +1,1 °C sur 2015-2024. La progression n'est pas régulière : les années 1990
-sont souvent sous la référence, les années 2000 basculent, et les cinq dernières années sont toutes
-au-dessus de +0,9 °C.
+sont souvent sous la référence, les années 2000 basculent, et les six dernières années sont toutes
+au-dessus de +0,8 °C.
 
 ### Mais le rythme varie du simple au sextuple selon la station
 
@@ -140,10 +140,10 @@ au-dessus de +0,9 °C.
 | Midelt | Midelt | 1508 | 0,77 | [+0,58 ; +0,93] | 0.0 | 34,9 °C | 3 % → 11 % |
 | Casablanca | Casablanca - Anfa | 62 | 0,61 | [+0,47 ; +0,77] | 0.0 | 27,7 °C | 4 % → 9 % |
 | Oujda | Oujda - Angad | 468 | 0,56 | [+0,41 ; +0,68] | 0.0 | 36,6 °C | 5 % → 9 % |
-| Marrakech | Marrakech - Menara | 468 | 0,47 | [+0,33 ; +0,60] | 0.0 | 40,3 °C | 6 % → 8 % |
+| Marrakech | Marrakech - Menara | 468 | 0,48 | [+0,33 ; +0,60] | 0.0 | 40,3 °C | 6 % → 8 % |
 | Ouarzazate | Ouarzazate | 1139 | 0,47 | [+0,37 ; +0,59] | 0.0 | 39,0 °C | 2 % → 12 % |
 | Tanger | Tanger - ville | 86 | 0,35 | [+0,24 ; +0,47] | 0.0 | 32,9 °C | 5 % → 7 % |
-| Tetouan | Tetouan - Saniat Rmel | 3 | 0,28 | [+0,15 ; +0,41] | 1e-05 | 31,7 °C | 4 % → 7 % |
+| Tetouan | Tetouan - Saniat Rmel | 3 | 0,27 | [+0,15 ; +0,40] | 1e-05 | 31,7 °C | 4 % → 7 % |
 | Rabat | Rabat - Sale | 84 | 0,12 | [−0,01 ; +0,21] | 0.06376 | 29,8 °C | 5 % → 8 % |
 
 Midelt (+0,77 °C/décennie, 1 508 m) et Casablanca-Anfa (+0,61) arrivent en tête ; Rabat-Salé (+0,12,
@@ -182,15 +182,14 @@ interpolation.
 
 ![Cycle annuel](figures/06_cycle_annuel.png)
 
-L'écart entre 1982-2011 et 2015-2024 est le plus faible en janvier (+0,8 °C) et en mars (+0,4 °C),
-et le plus fort en mai (+1,8 °C), puis en juillet et en octobre. Le réchauffement ne se répartit donc pas
-uniformément dans l'année : la fin du printemps et l'été se décalent le plus, ce qui rejoint la hausse
+L'écart entre 1982-2011 et 2015-2024 atteint son maximum en juillet et août, et son minimum en janvier.
+Le réchauffement marocain est donc d'abord un réchauffement d'été, ce qui est cohérent avec la hausse
 des jours extrêmes.
 
 ## Réponse à la question
 
 Non, le réchauffement n'est pas uniforme. Il est robuste et significatif dans sept stations sur huit,
-avec une moyenne nationale de +0,46 °C par décennie. Mais l'écart entre stations est trop grand
+avec une moyenne nationale de +0,45 °C par décennie. Mais l'écart entre stations est trop grand
 pour être lu comme une géographie du climat : il mélange un signal physique réel (l'intérieur et la
 montagne se réchauffent plus vite que le littoral atlantique) et des artefacts de mesure.
 
