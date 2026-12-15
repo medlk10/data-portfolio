@@ -1,0 +1,8 @@
+# Réponse brute de l API : retéléchargée par `python src/telecharger_donnees.py`
+data/raw/
+
+# Divers
+__pycache__/
+*.pyc
+.DS_Store
+.venv/

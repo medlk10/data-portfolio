@@ -1,0 +1,85 @@
+modele;horizon;MAE;RMSE;n
+AR(1) sur l'inflation;1;0.558;0.689;29
+AR(1) sur l'inflation;2;0.662;0.830;29
+AR(1) sur l'inflation;3;0.837;0.976;29
+AR(1) sur l'inflation;4;0.828;0.981;29
+AR(1) sur l'inflation;5;0.638;0.819;29
+AR(1) sur l'inflation;6;0.669;0.825;29
+AR(1) sur l'inflation;7;0.650;0.828;29
+AR(1) sur l'inflation;8;0.781;0.960;29
+AR(1) sur l'inflation;9;0.909;1.106;29
+AR(1) sur l'inflation;10;1.079;1.338;29
+AR(1) sur l'inflation;11;1.211;1.567;29
+AR(1) sur l'inflation;12;1.245;1.723;29
+Holt-Winters (tendance amortie + saisonnalité);1;0.325;0.413;29
+Holt-Winters (tendance amortie + saisonnalité);2;0.473;0.581;29
+Holt-Winters (tendance amortie + saisonnalité);3;0.572;0.660;29
+Holt-Winters (tendance amortie + saisonnalité);4;0.607;0.739;29
+Holt-Winters (tendance amortie + saisonnalité);5;0.624;0.747;29
+Holt-Winters (tendance amortie + saisonnalité);6;0.641;0.762;29
+Holt-Winters (tendance amortie + saisonnalité);7;0.589;0.738;29
+Holt-Winters (tendance amortie + saisonnalité);8;0.547;0.777;29
+Holt-Winters (tendance amortie + saisonnalité);9;0.713;0.953;29
+Holt-Winters (tendance amortie + saisonnalité);10;0.973;1.281;29
+Holt-Winters (tendance amortie + saisonnalité);11;1.302;1.707;29
+Holt-Winters (tendance amortie + saisonnalité);12;1.465;2.031;29
+Moyenne des 12 derniers mois;1;0.527;0.641;29
+Moyenne des 12 derniers mois;2;0.633;0.752;29
+Moyenne des 12 derniers mois;3;0.742;0.853;29
+Moyenne des 12 derniers mois;4;0.815;0.948;29
+Moyenne des 12 derniers mois;5;0.911;1.068;29
+Moyenne des 12 derniers mois;6;1.005;1.189;29
+Moyenne des 12 derniers mois;7;1.136;1.345;29
+Moyenne des 12 derniers mois;8;1.263;1.491;29
+Moyenne des 12 derniers mois;9;1.388;1.645;29
+Moyenne des 12 derniers mois;10;1.579;1.927;29
+Moyenne des 12 derniers mois;11;1.829;2.340;29
+Moyenne des 12 derniers mois;12;2.118;2.729;29
+Naïf (dernière valeur);1;0.370;0.481;29
+Naïf (dernière valeur);2;0.556;0.707;29
+Naïf (dernière valeur);3;0.687;0.839;29
+Naïf (dernière valeur);4;0.741;0.891;29
+Naïf (dernière valeur);5;0.816;0.919;29
+Naïf (dernière valeur);6;0.865;1.001;29
+Naïf (dernière valeur);7;0.935;1.124;29
+Naïf (dernière valeur);8;1.026;1.255;29
+Naïf (dernière valeur);9;1.132;1.407;29
+Naïf (dernière valeur);10;1.287;1.673;29
+Naïf (dernière valeur);11;1.557;2.065;29
+Naïf (dernière valeur);12;1.830;2.453;29
+SARIMA sur l'indice en logarithme;1;0.429;0.559;29
+SARIMA sur l'indice en logarithme;2;0.641;0.797;29
+SARIMA sur l'indice en logarithme;3;0.755;0.944;29
+SARIMA sur l'indice en logarithme;4;0.773;0.977;29
+SARIMA sur l'indice en logarithme;5;0.716;0.854;29
+SARIMA sur l'indice en logarithme;6;0.685;0.864;29
+SARIMA sur l'indice en logarithme;7;0.706;0.864;29
+SARIMA sur l'indice en logarithme;8;0.843;1.041;29
+SARIMA sur l'indice en logarithme;9;0.989;1.229;29
+SARIMA sur l'indice en logarithme;10;1.221;1.539;29
+SARIMA sur l'indice en logarithme;11;1.472;1.838;29
+SARIMA sur l'indice en logarithme;12;1.691;2.107;29
+Saisonnier naïf (même mois, an dernier);1;0.803;0.990;29
+Saisonnier naïf (même mois, an dernier);2;0.899;1.103;29
+Saisonnier naïf (même mois, an dernier);3;0.913;1.109;29
+Saisonnier naïf (même mois, an dernier);4;0.948;1.129;29
+Saisonnier naïf (même mois, an dernier);5;1.005;1.178;29
+Saisonnier naïf (même mois, an dernier);6;1.017;1.218;29
+Saisonnier naïf (même mois, an dernier);7;1.109;1.367;29
+Saisonnier naïf (même mois, an dernier);8;1.212;1.519;29
+Saisonnier naïf (même mois, an dernier);9;1.311;1.656;29
+Saisonnier naïf (même mois, an dernier);10;1.463;1.917;29
+Saisonnier naïf (même mois, an dernier);11;1.653;2.203;29
+Saisonnier naïf (même mois, an dernier);12;1.830;2.453;29
+Tendance linéaire sur 24 mois;1;0.701;0.955;29
+Tendance linéaire sur 24 mois;2;0.725;0.952;29
+Tendance linéaire sur 24 mois;3;0.748;0.973;29
+Tendance linéaire sur 24 mois;4;0.814;1.066;29
+Tendance linéaire sur 24 mois;5;0.876;1.171;29
+Tendance linéaire sur 24 mois;6;0.984;1.338;29
+Tendance linéaire sur 24 mois;7;1.076;1.445;29
+Tendance linéaire sur 24 mois;8;1.164;1.601;29
+Tendance linéaire sur 24 mois;9;1.322;1.788;29
+Tendance linéaire sur 24 mois;10;1.547;2.058;29
+Tendance linéaire sur 24 mois;11;1.832;2.441;29
+Tendance linéaire sur 24 mois;12;2.075;2.769;29

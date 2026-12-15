@@ -1,0 +1,253 @@
+modele;origine;mois_cible;horizon;prevu;reel
+Naïf (dernière valeur);2021-12-01;2022-01-01;1;3.128;3.128
+Naïf (dernière valeur);2021-12-01;2022-02-01;2;3.027;3.613
+Naïf (dernière valeur);2021-12-01;2022-03-01;3;2.827;5.263
+Naïf (dernière valeur);2021-12-01;2022-04-01;4;1.638;5.877
+Naïf (dernière valeur);2021-12-01;2022-05-01;5;1.345;5.860
+Naïf (dernière valeur);2021-12-01;2022-06-01;6;2.031;7.157
+Naïf (dernière valeur);2021-12-01;2022-07-01;7;1.638;7.707
+Naïf (dernière valeur);2021-12-01;2022-08-01;8;1.638;7.996
+Naïf (dernière valeur);2021-12-01;2022-09-01;9;0.957;8.325
+Naïf (dernière valeur);2021-12-01;2022-10-01;10;0.285;8.080
+Naïf (dernière valeur);2021-12-01;2022-11-01;11;0.095;8.349
+Naïf (dernière valeur);2021-12-01;2022-12-01;12;0.000;8.341
+Saisonnier naïf (même mois, an dernier);2021-12-01;2022-01-01;1;0.000;3.128
+Saisonnier naïf (même mois, an dernier);2021-12-01;2022-02-01;2;0.000;3.613
+Saisonnier naïf (même mois, an dernier);2021-12-01;2022-03-01;3;0.000;5.263
+Saisonnier naïf (même mois, an dernier);2021-12-01;2022-04-01;4;0.000;5.877
+Saisonnier naïf (même mois, an dernier);2021-12-01;2022-05-01;5;0.000;5.860
+Saisonnier naïf (même mois, an dernier);2021-12-01;2022-06-01;6;0.000;7.157
+Saisonnier naïf (même mois, an dernier);2021-12-01;2022-07-01;7;0.000;7.707
+Saisonnier naïf (même mois, an dernier);2021-12-01;2022-08-01;8;0.000;7.996
+Saisonnier naïf (même mois, an dernier);2021-12-01;2022-09-01;9;0.000;8.325
+Saisonnier naïf (même mois, an dernier);2021-12-01;2022-10-01;10;0.000;8.080
+Saisonnier naïf (même mois, an dernier);2021-12-01;2022-11-01;11;0.000;8.349
+Saisonnier naïf (même mois, an dernier);2021-12-01;2022-12-01;12;0.000;8.341
+Moyenne des 12 derniers mois;2021-12-01;2022-01-01;1;1.564;3.128
+Moyenne des 12 derniers mois;2021-12-01;2022-02-01;2;1.465;3.613
+Moyenne des 12 derniers mois;2021-12-01;2022-03-01;3;1.267;5.263
+Moyenne des 12 derniers mois;2021-12-01;2022-04-01;4;0.096;5.877
+Moyenne des 12 derniers mois;2021-12-01;2022-05-01;5;-0.192;5.860
+Moyenne des 12 derniers mois;2021-12-01;2022-06-01;6;0.484;7.157
+Moyenne des 12 derniers mois;2021-12-01;2022-07-01;7;0.096;7.707
+Moyenne des 12 derniers mois;2021-12-01;2022-08-01;8;0.096;7.996
+Moyenne des 12 derniers mois;2021-12-01;2022-09-01;9;-0.574;8.325
+Moyenne des 12 derniers mois;2021-12-01;2022-10-01;10;-1.236;8.080
+Moyenne des 12 derniers mois;2021-12-01;2022-11-01;11;-1.423;8.349
+Moyenne des 12 derniers mois;2021-12-01;2022-12-01;12;-1.517;8.341
+Tendance linéaire sur 24 mois;2021-12-01;2022-01-01;1;2.497;3.128
+Tendance linéaire sur 24 mois;2021-12-01;2022-02-01;2;2.527;3.613
+Tendance linéaire sur 24 mois;2021-12-01;2022-03-01;3;2.458;5.263
+Tendance linéaire sur 24 mois;2021-12-01;2022-04-01;4;1.402;5.877
+Tendance linéaire sur 24 mois;2021-12-01;2022-05-01;5;1.239;5.860
+Tendance linéaire sur 24 mois;2021-12-01;2022-06-01;6;2.053;7.157
+Tendance linéaire sur 24 mois;2021-12-01;2022-07-01;7;1.789;7.707
+Tendance linéaire sur 24 mois;2021-12-01;2022-08-01;8;1.918;7.996
+Tendance linéaire sur 24 mois;2021-12-01;2022-09-01;9;1.363;8.325
+Tendance linéaire sur 24 mois;2021-12-01;2022-10-01;10;0.816;8.080
+Tendance linéaire sur 24 mois;2021-12-01;2022-11-01;11;0.752;8.349
+Tendance linéaire sur 24 mois;2021-12-01;2022-12-01;12;0.783;8.341
+Holt-Winters (tendance amortie + saisonnalité);2021-12-01;2022-01-01;1;3.040;3.128
+Holt-Winters (tendance amortie + saisonnalité);2021-12-01;2022-02-01;2;2.897;3.613
+Holt-Winters (tendance amortie + saisonnalité);2021-12-01;2022-03-01;3;2.899;5.263
+Holt-Winters (tendance amortie + saisonnalité);2021-12-01;2022-04-01;4;1.936;5.877
+Holt-Winters (tendance amortie + saisonnalité);2021-12-01;2022-05-01;5;1.756;5.860
+Holt-Winters (tendance amortie + saisonnalité);2021-12-01;2022-06-01;6;2.118;7.157
+Holt-Winters (tendance amortie + saisonnalité);2021-12-01;2022-07-01;7;1.399;7.707
+Holt-Winters (tendance amortie + saisonnalité);2021-12-01;2022-08-01;8;1.923;7.996
+Holt-Winters (tendance amortie + saisonnalité);2021-12-01;2022-09-01;9;1.721;8.325
+Holt-Winters (tendance amortie + saisonnalité);2021-12-01;2022-10-01;10;1.336;8.080
+Holt-Winters (tendance amortie + saisonnalité);2021-12-01;2022-11-01;11;0.984;8.349
+Holt-Winters (tendance amortie + saisonnalité);2021-12-01;2022-12-01;12;0.624;8.341
+SARIMA sur l'indice en logarithme;2021-12-01;2022-01-01;1;3.200;3.128
+SARIMA sur l'indice en logarithme;2021-12-01;2022-02-01;2;3.149;3.613
+SARIMA sur l'indice en logarithme;2021-12-01;2022-03-01;3;3.150;5.263
+SARIMA sur l'indice en logarithme;2021-12-01;2022-04-01;4;2.282;5.877
+SARIMA sur l'indice en logarithme;2021-12-01;2022-05-01;5;2.218;5.860
+SARIMA sur l'indice en logarithme;2021-12-01;2022-06-01;6;2.681;7.157
+SARIMA sur l'indice en logarithme;2021-12-01;2022-07-01;7;2.141;7.707
+SARIMA sur l'indice en logarithme;2021-12-01;2022-08-01;8;2.689;7.996
+SARIMA sur l'indice en logarithme;2021-12-01;2022-09-01;9;2.505;8.325
+SARIMA sur l'indice en logarithme;2021-12-01;2022-10-01;10;2.097;8.080
+SARIMA sur l'indice en logarithme;2021-12-01;2022-11-01;11;1.815;8.349
+SARIMA sur l'indice en logarithme;2021-12-01;2022-12-01;12;1.609;8.341
+AR(1) sur l'inflation;2021-12-01;2022-01-01;1;-97.380;3.128
+AR(1) sur l'inflation;2021-12-01;2022-02-01;2;-97.605;3.613
+AR(1) sur l'inflation;2021-12-01;2022-03-01;3;-97.793;5.263
+AR(1) sur l'inflation;2021-12-01;2022-04-01;4;-97.968;5.877
+AR(1) sur l'inflation;2021-12-01;2022-05-01;5;-98.096;5.860
+AR(1) sur l'inflation;2021-12-01;2022-06-01;6;-98.185;7.157
+AR(1) sur l'inflation;2021-12-01;2022-07-01;7;-98.275;7.707
+AR(1) sur l'inflation;2021-12-01;2022-08-01;8;-98.343;7.996
+AR(1) sur l'inflation;2021-12-01;2022-09-01;9;-98.410;8.325
+AR(1) sur l'inflation;2021-12-01;2022-10-01;10;-98.467;8.080
+AR(1) sur l'inflation;2021-12-01;2022-11-01;11;-98.507;8.349
+AR(1) sur l'inflation;2021-12-01;2022-12-01;12;-98.540;8.341
+Naïf (dernière valeur);2022-12-01;2023-01-01;1;8.341;8.910
+Naïf (dernière valeur);2022-12-01;2023-02-01;2;7.729;10.085
+Naïf (dernière valeur);2022-12-01;2023-03-01;3;5.833;8.241
+Naïf (dernière valeur);2022-12-01;2023-04-01;4;4.004;7.825
+Naïf (dernière valeur);2022-12-01;2023-05-01;5;3.721;7.078
+Naïf (dernière valeur);2022-12-01;2023-06-01;6;3.159;5.505
+Naïf (dernière valeur);2022-12-01;2023-07-01;7;2.236;4.919
+Naïf (dernière valeur);2022-12-01;2023-08-01;8;1.963;4.996
+Naïf (dernière valeur);2022-12-01;2023-09-01;9;0.972;4.859
+Naïf (dernière valeur);2022-12-01;2023-10-01;10;0.528;4.310
+Naïf (dernière valeur);2022-12-01;2023-11-01;11;0.088;3.590
+Naïf (dernière valeur);2022-12-01;2023-12-01;12;0.000;3.412
+Saisonnier naïf (même mois, an dernier);2022-12-01;2023-01-01;1;0.000;8.910
+Saisonnier naïf (même mois, an dernier);2022-12-01;2023-02-01;2;0.000;10.085
+Saisonnier naïf (même mois, an dernier);2022-12-01;2023-03-01;3;0.000;8.241
+Saisonnier naïf (même mois, an dernier);2022-12-01;2023-04-01;4;0.000;7.825
+Saisonnier naïf (même mois, an dernier);2022-12-01;2023-05-01;5;0.000;7.078
+Saisonnier naïf (même mois, an dernier);2022-12-01;2023-06-01;6;0.000;5.505
+Saisonnier naïf (même mois, an dernier);2022-12-01;2023-07-01;7;0.000;4.919
+Saisonnier naïf (même mois, an dernier);2022-12-01;2023-08-01;8;0.000;4.996
+Saisonnier naïf (même mois, an dernier);2022-12-01;2023-09-01;9;0.000;4.859
+Saisonnier naïf (même mois, an dernier);2022-12-01;2023-10-01;10;0.000;4.310
+Saisonnier naïf (même mois, an dernier);2022-12-01;2023-11-01;11;0.000;3.590
+Saisonnier naïf (même mois, an dernier);2022-12-01;2023-12-01;12;0.000;3.412
+Moyenne des 12 derniers mois;2022-12-01;2023-01-01;1;5.039;8.910
+Moyenne des 12 derniers mois;2022-12-01;2023-02-01;2;4.445;10.085
+Moyenne des 12 derniers mois;2022-12-01;2023-03-01;3;2.608;8.241
+Moyenne des 12 derniers mois;2022-12-01;2023-04-01;4;0.834;7.825
+Moyenne des 12 derniers mois;2022-12-01;2023-05-01;5;0.560;7.078
+Moyenne des 12 derniers mois;2022-12-01;2023-06-01;6;0.015;5.505
+Moyenne des 12 derniers mois;2022-12-01;2023-07-01;7;-0.880;4.919
+Moyenne des 12 derniers mois;2022-12-01;2023-08-01;8;-1.145;4.996
+Moyenne des 12 derniers mois;2022-12-01;2023-09-01;9;-2.105;4.859
+Moyenne des 12 derniers mois;2022-12-01;2023-10-01;10;-2.536;4.310
+Moyenne des 12 derniers mois;2022-12-01;2023-11-01;11;-2.963;3.590
+Moyenne des 12 derniers mois;2022-12-01;2023-12-01;12;-3.048;3.412
+Tendance linéaire sur 24 mois;2022-12-01;2023-01-01;1;8.521;8.910
+Tendance linéaire sur 24 mois;2022-12-01;2023-02-01;2;8.445;10.085
+Tendance linéaire sur 24 mois;2022-12-01;2023-03-01;3;7.066;8.241
+Tendance linéaire sur 24 mois;2022-12-01;2023-04-01;4;5.734;7.825
+Tendance linéaire sur 24 mois;2022-12-01;2023-05-01;5;5.964;7.078
+Tendance linéaire sur 24 mois;2022-12-01;2023-06-01;6;5.905;5.505
+Tendance linéaire sur 24 mois;2022-12-01;2023-07-01;7;5.468;4.919
+Tendance linéaire sur 24 mois;2022-12-01;2023-08-01;8;5.694;4.996
+Tendance linéaire sur 24 mois;2022-12-01;2023-09-01;9;5.171;4.859
+Tendance linéaire sur 24 mois;2022-12-01;2023-10-01;10;5.211;4.310
+Tendance linéaire sur 24 mois;2022-12-01;2023-11-01;11;5.250;3.590
+Tendance linéaire sur 24 mois;2022-12-01;2023-12-01;12;5.657;3.412
+Holt-Winters (tendance amortie + saisonnalité);2022-12-01;2023-01-01;1;8.346;8.910
+Holt-Winters (tendance amortie + saisonnalité);2022-12-01;2023-02-01;2;7.848;10.085
+Holt-Winters (tendance amortie + saisonnalité);2022-12-01;2023-03-01;3;6.285;8.241
+Holt-Winters (tendance amortie + saisonnalité);2022-12-01;2023-04-01;4;4.770;7.825
+Holt-Winters (tendance amortie + saisonnalité);2022-12-01;2023-05-01;5;4.634;7.078
+Holt-Winters (tendance amortie + saisonnalité);2022-12-01;2023-06-01;6;3.825;5.505
+Holt-Winters (tendance amortie + saisonnalité);2022-12-01;2023-07-01;7;2.756;4.919
+Holt-Winters (tendance amortie + saisonnalité);2022-12-01;2023-08-01;8;3.111;4.996
+Holt-Winters (tendance amortie + saisonnalité);2022-12-01;2023-09-01;9;2.704;4.859
+Holt-Winters (tendance amortie + saisonnalité);2022-12-01;2023-10-01;10;2.594;4.310
+Holt-Winters (tendance amortie + saisonnalité);2022-12-01;2023-11-01;11;1.984;3.590
+Holt-Winters (tendance amortie + saisonnalité);2022-12-01;2023-12-01;12;1.710;3.412
+SARIMA sur l'indice en logarithme;2022-12-01;2023-01-01;1;8.385;8.910
+SARIMA sur l'indice en logarithme;2022-12-01;2023-02-01;2;8.015;10.085
+SARIMA sur l'indice en logarithme;2022-12-01;2023-03-01;3;7.061;8.241
+SARIMA sur l'indice en logarithme;2022-12-01;2023-04-01;4;6.449;7.825
+SARIMA sur l'indice en logarithme;2022-12-01;2023-05-01;5;6.418;7.078
+SARIMA sur l'indice en logarithme;2022-12-01;2023-06-01;6;5.832;5.505
+SARIMA sur l'indice en logarithme;2022-12-01;2023-07-01;7;5.307;4.919
+SARIMA sur l'indice en logarithme;2022-12-01;2023-08-01;8;5.368;4.996
+SARIMA sur l'indice en logarithme;2022-12-01;2023-09-01;9;5.064;4.859
+SARIMA sur l'indice en logarithme;2022-12-01;2023-10-01;10;5.065;4.310
+SARIMA sur l'indice en logarithme;2022-12-01;2023-11-01;11;4.815;3.590
+SARIMA sur l'indice en logarithme;2022-12-01;2023-12-01;12;4.712;3.412
+AR(1) sur l'inflation;2022-12-01;2023-01-01;1;-93.186;8.910
+AR(1) sur l'inflation;2022-12-01;2023-02-01;2;-93.618;10.085
+AR(1) sur l'inflation;2022-12-01;2023-03-01;3;-94.087;8.241
+AR(1) sur l'inflation;2022-12-01;2023-04-01;4;-94.512;7.825
+AR(1) sur l'inflation;2022-12-01;2023-05-01;5;-94.825;7.078
+AR(1) sur l'inflation;2022-12-01;2023-06-01;6;-95.125;5.505
+AR(1) sur l'inflation;2022-12-01;2023-07-01;7;-95.419;4.919
+AR(1) sur l'inflation;2022-12-01;2023-08-01;8;-95.661;4.996
+AR(1) sur l'inflation;2022-12-01;2023-09-01;9;-95.912;4.859
+AR(1) sur l'inflation;2022-12-01;2023-10-01;10;-96.123;4.310
+AR(1) sur l'inflation;2022-12-01;2023-11-01;11;-96.317;3.590
+AR(1) sur l'inflation;2022-12-01;2023-12-01;12;-96.484;3.412
+Naïf (dernière valeur);2023-12-01;2024-01-01;1;2.872;2.263
+Naïf (dernière valeur);2023-12-01;2024-02-01;2;1.199;0.342
+Naïf (dernière valeur);2023-12-01;2024-03-01;3;1.112;0.941
+Naïf (dernière valeur);2023-12-01;2024-04-01;4;-0.253;0.169
+Naïf (dernière valeur);2023-12-01;2024-05-01;5;0.169;0.424
+Naïf (dernière valeur);2023-12-01;2024-06-01;6;1.112;1.796
+Naïf (dernière valeur);2023-12-01;2024-07-01;7;0.767;1.279
+Naïf (dernière valeur);2023-12-01;2024-08-01;8;0.425;1.699
+Naïf (dernière valeur);2023-12-01;2024-09-01;9;-0.421;0.842
+Naïf (dernière valeur);2023-12-01;2024-10-01;10;-0.337;0.675
+Naïf (dernière valeur);2023-12-01;2024-11-01;11;-0.085;0.761
+Naïf (dernière valeur);2023-12-01;2024-12-01;12;0.000;0.677
+Saisonnier naïf (même mois, an dernier);2023-12-01;2024-01-01;1;0.000;2.263
+Saisonnier naïf (même mois, an dernier);2023-12-01;2024-02-01;2;0.000;0.342
+Saisonnier naïf (même mois, an dernier);2023-12-01;2024-03-01;3;0.000;0.941
+Saisonnier naïf (même mois, an dernier);2023-12-01;2024-04-01;4;0.000;0.169
+Saisonnier naïf (même mois, an dernier);2023-12-01;2024-05-01;5;0.000;0.424
+Saisonnier naïf (même mois, an dernier);2023-12-01;2024-06-01;6;0.000;1.796
+Saisonnier naïf (même mois, an dernier);2023-12-01;2024-07-01;7;0.000;1.279
+Saisonnier naïf (même mois, an dernier);2023-12-01;2024-08-01;8;0.000;1.699
+Saisonnier naïf (même mois, an dernier);2023-12-01;2024-09-01;9;0.000;0.842
+Saisonnier naïf (même mois, an dernier);2023-12-01;2024-10-01;10;0.000;0.675
+Saisonnier naïf (même mois, an dernier);2023-12-01;2024-11-01;11;0.000;0.761
+Saisonnier naïf (même mois, an dernier);2023-12-01;2024-12-01;12;0.000;0.677
+Moyenne des 12 derniers mois;2023-12-01;2024-01-01;1;2.321;2.263
+Moyenne des 12 derniers mois;2023-12-01;2024-02-01;2;0.656;0.342
+Moyenne des 12 derniers mois;2023-12-01;2024-03-01;3;0.570;0.941
+Moyenne des 12 derniers mois;2023-12-01;2024-04-01;4;-0.788;0.169
+Moyenne des 12 derniers mois;2023-12-01;2024-05-01;5;-0.367;0.424
+Moyenne des 12 derniers mois;2023-12-01;2024-06-01;6;0.570;1.796
+Moyenne des 12 derniers mois;2023-12-01;2024-07-01;7;0.227;1.279
+Moyenne des 12 derniers mois;2023-12-01;2024-08-01;8;-0.113;1.699
+Moyenne des 12 derniers mois;2023-12-01;2024-09-01;9;-0.955;0.842
+Moyenne des 12 derniers mois;2023-12-01;2024-10-01;10;-0.871;0.675
+Moyenne des 12 derniers mois;2023-12-01;2024-11-01;11;-0.620;0.761
+Moyenne des 12 derniers mois;2023-12-01;2024-12-01;12;-0.536;0.677
+Tendance linéaire sur 24 mois;2023-12-01;2024-01-01;1;5.376;2.263
+Tendance linéaire sur 24 mois;2023-12-01;2024-02-01;2;4.134;0.342
+Tendance linéaire sur 24 mois;2023-12-01;2024-03-01;3;4.516;0.941
+Tendance linéaire sur 24 mois;2023-12-01;2024-04-01;4;3.570;0.169
+Tendance linéaire sur 24 mois;2023-12-01;2024-05-01;5;4.475;0.424
+Tendance linéaire sur 24 mois;2023-12-01;2024-06-01;6;5.930;1.796
+Tendance linéaire sur 24 mois;2023-12-01;2024-07-01;7;6.038;1.279
+Tendance linéaire sur 24 mois;2023-12-01;2024-08-01;8;6.146;1.699
+Tendance linéaire sur 24 mois;2023-12-01;2024-09-01;9;5.716;0.842
+Tendance linéaire sur 24 mois;2023-12-01;2024-10-01;10;6.269;0.675
+Tendance linéaire sur 24 mois;2023-12-01;2024-11-01;11;7.004;0.761
+Tendance linéaire sur 24 mois;2023-12-01;2024-12-01;12;7.561;0.677
+Holt-Winters (tendance amortie + saisonnalité);2023-12-01;2024-01-01;1;2.943;2.263
+Holt-Winters (tendance amortie + saisonnalité);2023-12-01;2024-02-01;2;1.483;0.342
+Holt-Winters (tendance amortie + saisonnalité);2023-12-01;2024-03-01;3;1.748;0.941
+Holt-Winters (tendance amortie + saisonnalité);2023-12-01;2024-04-01;4;0.768;0.169
+Holt-Winters (tendance amortie + saisonnalité);2023-12-01;2024-05-01;5;1.354;0.424
+Holt-Winters (tendance amortie + saisonnalité);2023-12-01;2024-06-01;6;2.078;1.796
+Holt-Winters (tendance amortie + saisonnalité);2023-12-01;2024-07-01;7;1.650;1.279
+Holt-Winters (tendance amortie + saisonnalité);2023-12-01;2024-08-01;8;1.956;1.699
+Holt-Winters (tendance amortie + saisonnalité);2023-12-01;2024-09-01;9;1.735;0.842
+Holt-Winters (tendance amortie + saisonnalité);2023-12-01;2024-10-01;10;2.181;0.675
+Holt-Winters (tendance amortie + saisonnalité);2023-12-01;2024-11-01;11;2.312;0.761
+Holt-Winters (tendance amortie + saisonnalité);2023-12-01;2024-12-01;12;2.255;0.677
+SARIMA sur l'indice en logarithme;2023-12-01;2024-01-01;1;3.109;2.263
+SARIMA sur l'indice en logarithme;2023-12-01;2024-02-01;2;2.343;0.342
+SARIMA sur l'indice en logarithme;2023-12-01;2024-03-01;3;2.984;0.941
+SARIMA sur l'indice en logarithme;2023-12-01;2024-04-01;4;2.988;0.169
+SARIMA sur l'indice en logarithme;2023-12-01;2024-05-01;5;3.387;0.424
+SARIMA sur l'indice en logarithme;2023-12-01;2024-06-01;6;4.039;1.796
+SARIMA sur l'indice en logarithme;2023-12-01;2024-07-01;7;4.177;1.279
+SARIMA sur l'indice en logarithme;2023-12-01;2024-08-01;8;4.154;1.699
+SARIMA sur l'indice en logarithme;2023-12-01;2024-09-01;9;4.118;0.842
+SARIMA sur l'indice en logarithme;2023-12-01;2024-10-01;10;4.437;0.675
+SARIMA sur l'indice en logarithme;2023-12-01;2024-11-01;11;4.755;0.761
+SARIMA sur l'indice en logarithme;2023-12-01;2024-12-01;12;4.820;0.677
+AR(1) sur l'inflation;2023-12-01;2024-01-01;1;-97.372;2.263
+AR(1) sur l'inflation;2023-12-01;2024-02-01;2;-97.498;0.342
+AR(1) sur l'inflation;2023-12-01;2024-03-01;3;-97.577;0.941
+AR(1) sur l'inflation;2023-12-01;2024-04-01;4;-97.680;0.169
+AR(1) sur l'inflation;2023-12-01;2024-05-01;5;-97.735;0.424
+AR(1) sur l'inflation;2023-12-01;2024-06-01;6;-97.774;1.796
+AR(1) sur l'inflation;2023-12-01;2024-07-01;7;-97.837;1.279
+AR(1) sur l'inflation;2023-12-01;2024-08-01;8;-97.895;1.699
+AR(1) sur l'inflation;2023-12-01;2024-09-01;9;-97.959;0.842
+AR(1) sur l'inflation;2023-12-01;2024-10-01;10;-98.001;0.675
+AR(1) sur l'inflation;2023-12-01;2024-11-01;11;-98.035;0.761
+AR(1) sur l'inflation;2023-12-01;2024-12-01;12;-98.070;0.677
