@@ -73,7 +73,7 @@ la moyenne.
 
 ### 4. Un backtest glissant, sans information future
 
-Soixante origines, de juillet 2020 à juin 2024. À chaque origine, le modèle ne voit que les données
+Soixante origines, de juillet 2019 à juin 2024. À chaque origine, le modèle ne voit que les données
 jusqu'à ce mois, prévoit douze mois, et on compare aux chiffres publiés ensuite. Les paramètres sont
 réestimés à chaque origine, sinon le modèle travaillerait avec des informations qu'il n'aurait pas eues.
 
